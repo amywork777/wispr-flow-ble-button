@@ -20,7 +20,7 @@ push-to-talk button for Wispr Flow.
 | Quantity | Component | Notes |
 | --- | --- | --- |
 | 1 | Seeed Studio XIAO nRF52840 | Standard version; the Sense model is not required |
-| 1 | Cherry MX-compatible mechanical keyboard switch | Normally open; the case is sized for a standard Cherry MX body |
+| 1 | Pre-wired Cherry MX-compatible mechanical keyboard switch | Normally open; supplied inside a removable clear plastic outer casing |
 | 1 | LP502030 3.7 V single-cell LiPo battery | Confirm connector polarity before connecting |
 | 1 | 8.5 × 3.5 × 3.5 mm SPST slide switch | Wired inline with the battery connection |
 | 2 | Short hookup wires | Connect the keyboard switch to `D0` and `GND` |
@@ -28,6 +28,12 @@ push-to-talk button for Wispr Flow.
 
 Optional mechanical parts such as a keycap and enclosure depend on the desired
 physical build and are not required electrically.
+
+> [!IMPORTANT]
+> The pre-wired Cherry MX switch used in this build comes inside a clear plastic
+> outer casing. Remove that outer casing to access its two wires before wiring
+> the button. Do not take apart the internal switch mechanism itself. The two
+> switch wires have no polarity, so either wire can connect to `D0` or `GND`.
 
 > [!CAUTION]
 > LiPo connector polarity is not universal. Verify that battery positive reaches
