@@ -1,0 +1,14 @@
+# Arduino build output
+build/
+*.elf
+*.hex
+*.bin
+*.uf2
+*.zip
+
+# macOS
+.DS_Store
+
+# Python-generated cache files used by the optional case generator
+__pycache__/
+*.pyc
